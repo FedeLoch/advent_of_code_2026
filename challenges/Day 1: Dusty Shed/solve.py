@@ -12,3 +12,5 @@ bag = list(sorted(bag.items(), key=lambda item: item[1]))
 
 # Part 1
 print('Part 1:', bag[-1][0] * bag[-2][0] * bag[-3][0])
+# Part 2
+print('Part 2:', bag[0][0] * bag[1][0] * bag[2][0])
